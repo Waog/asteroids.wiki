@@ -12,9 +12,9 @@ Example branch name: `fix/33-github-practices`
 * `feature`
 
 ## Pull Requests
-Title: either `fix/33-github-practices` or `Fix/33 github practices`
-Body: `#33`
-Wait for successful Travis build.
+* Title: either `fix/33-github-practices` or `Fix/33 github practices`
+* Body: `#33`
+* Wait for successful Travis build.
 
 # Commit Messages
 Example:

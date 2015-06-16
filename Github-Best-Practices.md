@@ -15,6 +15,8 @@ FIX #33
 ```
 
 ## Icons
+Use exactly two of these icons (if necessary double one icon). Use them in this order. Always use the topmost two icons applicable.
+
 1. :construction: defect code base (under construction)
 1. :wrench: configuration and changes to build process
 1. :books: changes to use of libraries

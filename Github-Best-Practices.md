@@ -2,6 +2,15 @@
 ## Labels
 [Issuehub Label Guide](http://issuehub.io/label-guide)
 # Branching
+[Task Driven Development](https://www.plasticscm.com/branch-per-task-guide/intro/what-is-a-task.html)
+
+Example branch name: `fix/33-github-practices`
+## Categories
+* `config`
+* `fix`
+* `refactor`
+* `feature`
+
 ## Pull Requests
 # Commit Messages
 Example:
@@ -20,7 +29,7 @@ Use exactly two of these icons (if necessary double one icon). Use them in this 
 1. :construction: defect code base (under construction)
 1. :wrench: configuration and changes to build process
 1. :books: changes to use of libraries
-1. :seedling: new features or files
-1. :herb: improvement or update
-1. :bug: fix
+1. :seedling: new features or files to app
+1. :herb: improvements to app
 1. :droplet: cleanup or refactoring
+1. :bug: fix

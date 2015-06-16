@@ -21,11 +21,13 @@ Example:
 ```
 :herb: :droplet: #33 Issue Best Practices Wiki
 
-- wrote example commit message
-- added commit message icons
+- add example commit message
+- add commit message icons
 
 FIX #33
 ```
+
+Use Imperative (*Fix* not *Fixed* or *Fixes*)!
 
 ## Icons
 Use exactly two of these icons (if necessary double one icon). Use them in this order. Always use the topmost two icons applicable.

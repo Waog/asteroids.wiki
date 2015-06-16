@@ -6,7 +6,7 @@
 # Commit Messages
 Example:
 ```
-:herbs: :droplet: #33 Issue Best Practices Wiki
+:herb: :droplet: #33 Issue Best Practices Wiki
 
 - wrote example commit message
 - added commit message icons
@@ -15,3 +15,10 @@ FIX #33
 ```
 
 ## Icons
+1. :construction: defect code base (under construction)
+1. :wrench: configuration and changes to build process
+1. :books: changes to use of libraries
+1. :seedling: new features or files
+1. :herb: improvement or update
+1. :bug: fix
+1. :droplet: cleanup or refactoring

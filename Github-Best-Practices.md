@@ -3,7 +3,14 @@ Use common sense for naming. Titles should be short and precise. Your tickets ma
 
 Titles of Bug Issues should describe the problems, not the solutions. Possible solutions are may be listed in the body/comments.
 ## Labels
-[Issuehub Label Guide](http://issuehub.io/label-guide)
+* bug
+* enhancement _(improving functionality of the game)_
+* assets _(sounds, graphics etc.)_
+* help wanted
+* refactoring _(improving code without functionality changes)_
+* skip _(duplicate, wont fix, invalid etc., attached after closing issue)_
+* task _(documentation, configuration, non-coding issues)_
+
 # Branching
 [Task Driven Development](https://www.plasticscm.com/branch-per-task-guide/intro/what-is-a-task.html)
 

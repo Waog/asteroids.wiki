@@ -1,4 +1,5 @@
 # Issues
+Use common sense for naming. Titles should be short and precise. Your tickets may be renamed anytime.
 ## Labels
 [Issuehub Label Guide](http://issuehub.io/label-guide)
 # Branching

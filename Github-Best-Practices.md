@@ -1,5 +1,7 @@
 # Issues
 Use common sense for naming. Titles should be short and precise. Your tickets may be renamed anytime.
+
+Titles of Bug Issues should describe the problems, not the solutions. Possible solutions are may be listed in the body/comments.
 ## Labels
 [Issuehub Label Guide](http://issuehub.io/label-guide)
 # Branching

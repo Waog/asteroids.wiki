@@ -50,4 +50,4 @@ Use exactly two of these icons (if necessary double one icon). Use them in this 
 1. :droplet: cleanup or refactoring
 1. :bug: fix
 
-TODO: an icon for documentation changes is missing
+TODO: an icon for documentation changes is missing. How about :memo: ?
